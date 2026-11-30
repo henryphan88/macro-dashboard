@@ -2,31 +2,31 @@
   {
     "id": "real_yield",
     "value": 2.73,
-    "z": 2.1471790693082795,
+    "z": 2.1445815961007626,
     "desc": "10-year TIPS real yield; rising real yields pressure growth and long-duration assets."
   },
   {
     "id": "breakeven",
     "value": 2.15,
-    "z": -2.5332636134384625,
+    "z": -2.534800863341708,
     "desc": "10-year inflation breakeven; higher breakevens imply rising inflation expectations."
   },
   {
     "id": "usd",
     "value": 123.5978,
-    "z": 0.6509628368793862,
+    "z": 0.6552930991782728,
     "desc": "Trade-weighted USD (broad); a stronger dollar can be a headwind for risk assets and commodities."
   },
   {
     "id": "hy_oas",
     "value": 3.77,
-    "z": 2.434330525835022,
+    "z": 2.4319235061884004,
     "desc": "High-yield credit option-adjusted spread; widening spreads suggest stress in credit markets."
   },
   {
     "id": "ig_oas",
     "value": 0.99,
-    "z": 1.8805359949017373,
+    "z": 1.8784795491590875,
     "desc": "Investment-grade credit spread; widening indicates risk aversion and tightening conditions."
   },
   {
@@ -44,19 +44,19 @@
   {
     "id": "spx_rsi14",
     "value": 43.954365093398785,
-    "z": -0.7455861012326063,
+    "z": -0.7500034977687069,
     "desc": "S&P 500 RSI (14-day); measures momentum; overbought >70, oversold <30."
   },
   {
     "id": "vix_level",
     "value": 26.8,
-    "z": 1.7721116345251289,
+    "z": 1.7703508433298432,
     "desc": "CBOE Volatility Index (VIX); higher levels signal market stress."
   },
   {
     "id": "vix_term",
     "value": 2.0,
-    "z": 2.3601382538560594,
+    "z": 2.3573452636578573,
     "desc": "VIX term structure (VIX minus VIX3M); positive spread indicates backwardation (stress)."
   }
 ]
