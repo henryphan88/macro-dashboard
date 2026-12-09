@@ -1,14 +1,14 @@
 [
   {
     "id": "real_yield",
-    "value": 2.9,
-    "z": 2.585427058352867,
+    "value": 2.89,
+    "z": 2.533708703199934,
     "desc": "10-year TIPS real yield; rising real yields pressure growth and long-duration assets."
   },
   {
     "id": "breakeven",
-    "value": 2.12,
-    "z": -2.842888589785441,
+    "value": 2.13,
+    "z": -2.68017907663696,
     "desc": "10-year inflation breakeven; higher breakevens imply rising inflation expectations."
   },
   {
@@ -19,14 +19,14 @@
   },
   {
     "id": "hy_oas",
-    "value": 3.55,
-    "z": 1.705886976648275,
+    "value": 3.63,
+    "z": 1.9388357267109106,
     "desc": "High-yield credit option-adjusted spread; widening spreads suggest stress in credit markets."
   },
   {
     "id": "ig_oas",
-    "value": 0.94,
-    "z": 1.2497526874903995,
+    "value": 0.96,
+    "z": 1.4813749615283014,
     "desc": "Investment-grade credit spread; widening indicates risk aversion and tightening conditions."
   },
   {
@@ -49,14 +49,14 @@
   },
   {
     "id": "vix_level",
-    "value": 21.67,
-    "z": 0.6454298843973393,
+    "value": 23.26,
+    "z": 0.9904407612039329,
     "desc": "CBOE Volatility Index (VIX); higher levels signal market stress."
   },
   {
     "id": "vix_term",
-    "value": -0.8699999999999974,
-    "z": 0.6476268291740874,
+    "value": -0.5399999999999991,
+    "z": 0.842325147468509,
     "desc": "VIX term structure (VIX minus VIX3M); positive spread indicates backwardation (stress)."
   }
 ]
