@@ -1,32 +1,32 @@
 [
   {
     "id": "real_yield",
-    "value": 2.8,
-    "z": 2.1857425927146563,
+    "value": 2.79,
+    "z": 2.1417143288148255,
     "desc": "10-year TIPS real yield; rising real yields pressure growth and long-duration assets."
   },
   {
     "id": "breakeven",
-    "value": 2.09,
-    "z": -3.1375754915004883,
+    "value": 2.08,
+    "z": -3.2354361696548355,
     "desc": "10-year inflation breakeven; higher breakevens imply rising inflation expectations."
   },
   {
     "id": "usd",
-    "value": 124.5892,
-    "z": 1.0166737123411211,
+    "value": 125.1602,
+    "z": 1.192860962048101,
     "desc": "Trade-weighted USD (broad); a stronger dollar can be a headwind for risk assets and commodities."
   },
   {
     "id": "hy_oas",
-    "value": 3.76,
-    "z": 2.287929730831639,
+    "value": 3.85,
+    "z": 2.5224662991013114,
     "desc": "High-yield credit option-adjusted spread; widening spreads suggest stress in credit markets."
   },
   {
     "id": "ig_oas",
-    "value": 0.97,
-    "z": 1.5758076058107486,
+    "value": 1.01,
+    "z": 2.0266039435514536,
     "desc": "Investment-grade credit spread; widening indicates risk aversion and tightening conditions."
   },
   {
@@ -38,25 +38,25 @@
   {
     "id": "claims",
     "value": 193000.0,
-    "z": -1.6724689881412487,
+    "z": -1.6618602864017133,
     "desc": "Weekly initial unemployment claims; rising claims may signal labor market weakness."
   },
   {
     "id": "spx_rsi14",
-    "value": 57.34589557869323,
-    "z": 0.14602078821826292,
+    "value": 34.50615239286982,
+    "z": -1.3934159176703709,
     "desc": "S&P 500 RSI (14-day); measures momentum; overbought >70, oversold <30."
   },
   {
     "id": "vix_level",
-    "value": 26.23,
-    "z": 1.6228404562901557,
+    "value": 24.61,
+    "z": 1.2645158147343607,
     "desc": "CBOE Volatility Index (VIX); higher levels signal market stress."
   },
   {
     "id": "vix_term",
-    "value": 0.40000000000000213,
-    "z": 1.384868914326797,
+    "value": -0.4499999999999993,
+    "z": 0.8801769561125928,
     "desc": "VIX term structure (VIX minus VIX3M); positive spread indicates backwardation (stress)."
   }
 ]
