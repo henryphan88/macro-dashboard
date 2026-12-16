@@ -1,14 +1,14 @@
 [
   {
     "id": "real_yield",
-    "value": 2.79,
-    "z": 2.1417143288148255,
+    "value": 2.78,
+    "z": 2.098465335940295,
     "desc": "10-year TIPS real yield; rising real yields pressure growth and long-duration assets."
   },
   {
     "id": "breakeven",
-    "value": 2.08,
-    "z": -3.2354361696548355,
+    "value": 2.07,
+    "z": -3.3288503510433034,
     "desc": "10-year inflation breakeven; higher breakevens imply rising inflation expectations."
   },
   {
@@ -43,8 +43,8 @@
   },
   {
     "id": "spx_rsi14",
-    "value": 34.50615239286982,
-    "z": -1.3934159176703709,
+    "value": 32.32356895778983,
+    "z": -1.5354614386255179,
     "desc": "S&P 500 RSI (14-day); measures momentum; overbought >70, oversold <30."
   },
   {
