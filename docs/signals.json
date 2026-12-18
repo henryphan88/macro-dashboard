@@ -1,62 +1,62 @@
 [
   {
     "id": "real_yield",
-    "value": 2.77,
-    "z": 2.0536293265676595,
+    "value": 2.81,
+    "z": 2.1648404166414457,
     "desc": "10-year TIPS real yield; rising real yields pressure growth and long-duration assets."
   },
   {
     "id": "breakeven",
-    "value": 2.09,
-    "z": -3.0280796681415576,
+    "value": 2.13,
+    "z": -2.48018830725156,
     "desc": "10-year inflation breakeven; higher breakevens imply rising inflation expectations."
   },
   {
     "id": "usd",
     "value": 125.1602,
-    "z": 1.1997758481692153,
+    "z": 1.207309055447768,
     "desc": "Trade-weighted USD (broad); a stronger dollar can be a headwind for risk assets and commodities."
   },
   {
     "id": "hy_oas",
-    "value": 3.91,
-    "z": 2.6765368433724537,
+    "value": 3.89,
+    "z": 2.5956923989684806,
     "desc": "High-yield credit option-adjusted spread; widening spreads suggest stress in credit markets."
   },
   {
     "id": "ig_oas",
     "value": 1.03,
-    "z": 2.244132579753992,
+    "z": 2.22867678839847,
     "desc": "Investment-grade credit spread; widening indicates risk aversion and tightening conditions."
   },
   {
     "id": "net_liquidity",
-    "value": -860776174000000.0,
-    "z": -0.5754088234414271,
+    "value": -842936192000000.0,
+    "z": -0.4861219907864394,
     "desc": "Net liquidity = Fed balance sheet minus reverse repo and Treasury cash; rising liquidity supports risk assets."
   },
   {
     "id": "claims",
-    "value": 193000.0,
-    "z": -1.6618602864017133,
+    "value": 181000.0,
+    "z": -2.4264111533952604,
     "desc": "Weekly initial unemployment claims; rising claims may signal labor market weakness."
   },
   {
     "id": "spx_rsi14",
     "value": 38.80941146190803,
-    "z": -1.098205832459758,
+    "z": -1.100144624945083,
     "desc": "S&P 500 RSI (14-day); measures momentum; overbought >70, oversold <30."
   },
   {
     "id": "vix_level",
-    "value": 25.4,
-    "z": 1.430442176842126,
+    "value": 23.77,
+    "z": 1.0714792454710211,
     "desc": "CBOE Volatility Index (VIX); higher levels signal market stress."
   },
   {
     "id": "vix_term",
-    "value": -0.4299999999999997,
-    "z": 0.8886853834588001,
+    "value": -0.740000000000002,
+    "z": 0.7031985420089462,
     "desc": "VIX term structure (VIX minus VIX3M); positive spread indicates backwardation (stress)."
   }
 ]
